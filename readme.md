@@ -52,6 +52,6 @@ src/
    ```
 3. Compile e execute a classe principal:
    ```bash
-   javac src/Main.java
-   java src.Main
+   javac Main.java
+   java Main
    ```
